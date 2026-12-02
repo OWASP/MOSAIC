@@ -6,12 +6,12 @@
 - We currently have too many standards. There is a critical need to establish consensus, coordinate, and extract best practices across the existing standards.
 
 ### Coordination: MOSAIC participants....
-- remain independent
 - choose collaboration over competition
-- choose lightweight coordination over procedures and committees
+- choose open coordination
 - choose standard landscape clarity over gains for individual organizations
 - choose collective coordination over 1-on-1 or no coordination
-- choose open coordination
+- choose lightweight coordination over procedures and committees
+- remain independent
 
 ### Strive: MOSAIC participants....
 - strive for being aligned on terminology and taxonomy, to prevent confusion
